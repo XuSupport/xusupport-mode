@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xusupport Mode"
+  short_description: "按工程任务选择调查、修复、评审或发布路径，验证下游影响"
+  default_prompt: "用 $xusupport-mode 评估这次变更对旧数据、调用方和回滚的影响，先不部署。"
